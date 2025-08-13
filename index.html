@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JTG Frontend Assignment</title>
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+   <!-- Smooth Scroll -->
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+  </style>
+</head>
+<body>
+
+  <section class="wrapper">
+
+    <!-- ===== Header (Frame 30) ===== -->
+    <header class="header">
+      <div class="logo">JTGeats</div>
+
+      <nav class="navbar">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#blog">Blog</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <!-- Frame 29: Icons with Ellipse BG -->
+      <div class="icon-group">
+       <span class="ellipse-bg"></span> 
+        <img src="assets/icons/Seach and cart.png" alt="Search" class="icon">
+        
+      </div>
+    </header>
+
+  <section id="home" class="hero-section wrapper">
+  <!-- Full kitchen background -->
+  <img src="assets/landing/background-complete.png" alt="Kitchen BG" class="bg-kitchen" />
+
+  <!-- Left Side -->
+  <div class="hero-left">
+    <h1>Authentic Home<br>food in India</h1>
+    <p>JTGeats is a courier service in which authentic home<br>cook food is delivered to a customer.</p>
+    <div class="search-box">
+      <input type="text" placeholder="Search food you love" />
+      <button>Search</button>
+    </div>
+  </div>
+
+  <!-- Right Side Image Layering -->
+  <div class="hero-right">
+    <img src="assets/landing/Table.png" class="img-table" alt="Table">
+    <img src="assets/landing/Jars.png" class="img-jars" alt="Jars">
+    <img src="assets/landing/cooking-pots.png" class="img-pots" alt="Cooking Pots">
+    <img src="assets/landing/character.png" class="img-character" alt="Chef">
+  </div>
+</section>
+</section>
+
+
+ <section id="about" class="kitchen-wrapper"> 
+<div class="kitchen-section">
+  <h2>Home Kitchen</h2>
+  <div class="kitchen-grid">
+
+    <!-- Frame 18 -->
+     <div class="product-card">
+      <img src="assets/frame18/Product card.png " alt="Home made pizza 4">
+    </div>
+    <div class="product-card">
+      <img src="assets/frame18/Product card (1).png" alt="Home made pizza 4">
+    </div>
+    <div class="product-card">
+      <img src="assets/frame18/Product card (2).png" alt="Home made pizza 5">
+    </div>
+    <div class="product-card">
+      <img src="assets/frame18/Product card (3).png" alt="Home made pizza 6">
+    </div>
+
+    <!-- Frame 19 -->
+     <div class="product-card">
+      <img src="assets/frame19/Product card.png " alt="Home made pizza 4">
+    </div>
+    <div class="product-card">
+      <img src="assets/frame19/Product card (1).png" alt="Home made pizza 4">
+    </div>
+    <div class="product-card">
+      <img src="assets/frame19/Product card (2).png" alt="Home made pizza 5">
+    </div>
+    <div class="product-card">
+      <img src="assets/frame19/Product card (3).png" alt="Home made pizza 6">
+    </div>
+
+    <!-- Frame 20 -->
+    <div class="product-card">
+      <img src="assets/frame18/Product card.png" alt="Home made pizza 7">
+    </div>
+    <div class="product-card">
+      <img src="assets/frame18/Product card (1).png" alt="Home made pizza 8">
+    </div>
+    <div class="product-card">
+      <img src="assets/frame18/Product card (2).png" alt="Home made pizza 9">
+    </div>
+    <div class="product-card">
+      <img src="assets/frame18/Product card (3).png" alt="Home made pizza 7">
+    </div>
+
+  </div>
+</div>
+</section>
+
+  <section id="menu" class="popular-section">
+  <h2>Popular Items</h2>
+
+  <div class="slider-wrapper">
+    <img src="assets/icons/right.png" alt="left" id="leftArrow" />
+
+    <div class="slider" id="popularSlider">
+      <div class="slide"><img src="assets/frame20/Product card (2).png  " alt="product"></div>
+      <div class="slide"><img src="assets/frame20/Tandoori card (2).png" alt="product"></div>
+      <div class="slide"><img src="assets/frame20/Product card (3).png" alt="product"></div>
+      <div class="slide"><img src="assets/frame19/Product card.png" alt="product"></div>
+      <div class="slide"><img src="assets/frame19/Product card (1).png" alt="product"></div>
+      <div class="slide"><img src="assets/frame19/Product card (2).png" alt="product"></div>
+      <div class="slide"><img src="assets/frame18/Product card.png" alt="product"></div>
+      <div class="slide"><img src="assets/frame18/Product card (1).png" alt="product"></div>
+      <div class="slide"><img src="assets/frame18/Product card (2).png" alt="product"></div>
+    </div>
+
+    <img src="assets/icons/Arrow (1).png" alt="right" id="rightArrow" />
+  </div>
+</section>
+
+<!-- Request Button -->
+<div class="request-button-container">
+  <button id="requestDishBtn" class="request-dish-btn">Request a Dish</button>
+</div>
+
+<!-- Modal -->
+<div id="dishModal" class="modal-overlay">
+  <div class="modal">
+    <h2>Request a Dish</h2>
+    <form>
+      <input type="text" placeholder="Dish Name" required />
+      <textarea  placeholder="Describe the dish..." rows="4" required spellcheck="false" autocomplete="off" ></textarea>
+      <div class="modal-actions">
+        <button type="button" id="cancelBtn" class="cancel-btn">Cancel</button>
+        <button type="submit" id="submitBtn" class="submit-btn">Submit Request</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+
+<section id="blog" class="video-section">
+  <!-- Background Cover Image -->
+  <div class="video-cover-bg">
+    <img src="assets/images/cover.png" alt="Cover image" />
+  </div>
+
+  <!-- Foreground Text and Video -->
+  <div class="video-content">
+    <h2>
+      We are providing best <br />
+      home cooked food delivery service.
+    </h2>
+    <p>
+      Away from home and craving the tasty homemade recipes? <br />
+      Choose from a selection of our delicious home cooked dishes.
+    </p>
+
+      <div class="video-wrapper">
+      <video
+        id="promoVideo"
+        src="assets\icons\video\shikha.mp4.mp4"
+        poster="assets\icons\video\shikha.mp4.png"
+        muted
+      ></video>
+
+      <div class="video-overlay"></div>
+
+      <div class="play-button" id="playIcon">
+        <img src="assets/icons/Arrow.png" alt="Play" />
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact-section">
+  <div class="contact-container">
+    <div class="contact-left">
+      <h2>Do you have a question<br>or want to become a seller?</h2>
+      <p>Fill this form and our manager will contact you next 48 hours.</p>
+
+      <form id="contactForm">
+        <div class="input-group">
+          <input type="text" id="name" name="name" placeholder="Your Name" required>
+          <input type="email" id="email" name="email" placeholder="Your e-mail" required>
+        </div>
+        <textarea spellcheck="false"  id="message" name="message" placeholder="Your message" required></textarea>
+       
+          <button type="submit">Submit</button>
+        <p class="form-message" id="formMessage"></p>
+      </form>
+    </div>
+
+    <div class="contact-right">
+      <img src="assets/images/Food_delivery_cute_man_riding_motorcycles_cartoon_art_illustration 2.png" alt="Delivery Illustration">
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-container">
+    <div class="footer-left">
+      <h2 class="footer-logo">JTGeats</h2>
+    </div>
+
+    <nav class="footer-nav">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#menu">Menu</a>
+      <a href="#blog">Blog</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="footer-socials">
+      <a href="#"><img src="assets/icons/Facebook.png" alt="Facebook" /></a>
+      <a href="#"><img src="assets/icons/iconoir_add-to-cart.png" alt="Instagram" /></a>
+    </div>
+  </div>
+
+  <hr class="footer-divider" />
+</footer>
+
+
+
+
+<!-- Link JS -->
+<script src="js/main.js" defer></script>
+
+
+</body>
+</html>
